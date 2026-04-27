@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta CEP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body >
+
+    <div class="container">
+        <h2>Consultar Endereço</h2>
+        <div class="input-group">
+            <input type="text" id="cep" placeholder="00000-000" maxlength="9">
+            <button id="btnConsultar">Consultar</button>
+        </div>
+
+        <div id="resultado" class="hidden">
+            <p><strong>Rua:</strong> <span id="rua"></span></p>
+            <p><strong>Bairro:</strong> <span id="bairro"></span></p>
+            <p><strong>Cidade:</strong> <span id="cidade"></span></p>
+            <p><strong>DDD:</strong> <span id="ddd"></span></p>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
